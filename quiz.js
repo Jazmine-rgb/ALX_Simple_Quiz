@@ -16,7 +16,7 @@ function checkAnswer ()
   const userAnswer = selectedOption.value;
 
   // 3. Compare user's answer to correct answer
-  if ( userAnswer === correctAnswer )
+  if (userAnswer === correctAnswer)
   {
     document.getElementById( "feedback" ).textContent = "Correct! Well done.";
   } else
